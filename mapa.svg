@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 22 735 470" role="img" aria-labelledby="title desc">
 <title id="title">Comunidades por la educación pública</title>
 <desc id="desc">Galicia, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Illes Balears, Andalucía, La Rioja y Castilla-La Mancha aparecen en verde oscuro. Los números enlazan a la información de cada comunidad. Canarias aparece en un recuadro.</desc>
 <style> .region{fill:#dce7d4;stroke:#f9faf3;stroke-width:1.4;stroke-linejoin:round;fill-rule:evenodd}.active{fill:#205640}.marker{fill:#d8f36a;stroke:#f9faf3;stroke-width:2}.number{font:700 11px sans-serif;fill:#153f31;text-anchor:middle;dominant-baseline:central}a:focus .marker,a:hover .marker{fill:#fff;stroke:#153f31;stroke-width:3}.inset{fill:none;stroke:#c3d3bd;stroke-width:1;stroke-dasharray:3 4}.inset-label{font:10px sans-serif;letter-spacing:1px;fill:#718174}</style>
